@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>暮影飲料店</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<h1>🌌 暮影飲料店</h1>
+<p id="intro">命運正在為你調製飲料…</p>
+
+<button id="drawBtn">抽取命運飲料</button>
+<button id="redrawBtn" style="display:none;">再抽一次</button>
+
+<div id="animation"></div>
+
+<div id="result">
+  <img id="drinkImg" src="" alt="" style="display:none; width:150px; margin-top:15px;">
+  <div id="textResult"></div>
+</div>
+
+<div id="cumulativeDisplay">
+  🔮 累計光值: <span id="loveTotal">0</span> | 影值: <span id="shadowTotal">0</span>
+</div>
+
+<div id="particles"></div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
